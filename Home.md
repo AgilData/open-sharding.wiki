@@ -8,7 +8,7 @@ The key components of the Open Sharding Project are the Open Sharding Protocol a
 
 This project has two public repositories:
 
-    Source/SVN: This repository is used for obtaining binary builds of Open Sharding components.
-    Source/Git: The [Git repository](https://github.com/AgilData/open-sharding/) contains open source Open Sharding source code, allowing developers to build the components themselves, or just browse the source.
+* Source/SVN: This repository is used for obtaining binary builds of Open Sharding components.
+* Source/Git: The [Git repository](https://github.com/AgilData/open-sharding) contains open source Open Sharding source code, allowing developers to build the components themselves, or just browse the source.
 
 The Wiki contains basic documentation for the project. If you do not find the answers you need, you can email: info@open-sharding.org.
