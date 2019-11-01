@@ -10,3 +10,4 @@
 
 [Open-Sharding-Specifications](https://github.com/AgilData/open-sharding/wiki/Open-Sharding-Specifications)
 * [MySQLBinLogConverter Specification](https://github.com/AgilData/open-sharding/wiki/MySQLBinLogConverter-Specification)
+[Build Notes:]()
