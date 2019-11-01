@@ -12,3 +12,6 @@
 * [MySQLBinLogConverter Specification](https://github.com/AgilData/open-sharding/wiki/MySQLBinLogConverter-Specification)
 
 [Build Notes:](https://github.com/AgilData/open-sharding/wiki/Build-Notes:)
+* [Amazon Linux]https://github.com/AgilData/open-sharding/wiki/Amazon-Linux
+* [Building on FreeBSD](https://github.com/AgilData/open-sharding/wiki/Building-on-FreeBSD)
+* [Debian 5 Lenny](https://github.com/AgilData/open-sharding/wiki/Debian-5-Lenny
