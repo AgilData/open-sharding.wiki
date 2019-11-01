@@ -1,17 +1,14 @@
-[Open Sharding Protocol](https://github.com/AgilData/open-sharding/wiki/Open-Sharding-Protocol)
+Open Sharding Project
 
-[MyOSP Versions](https://github.com/AgilData/open-sharding/wiki/MyOSP-versions)
+The Open Sharding project is an initiative to provide a high-performance, standardized architecture access for application architects and developers to the capabilities of Database Sharding. Database Sharding is a proven technology for shared-nothing partitioning of databases across multiple servers, allowing unlimited scalability and performance. Open Sharding components are DBMS and vendor agnostic, in that they can operate with any DBMS, including: traditional SQL relational databases, NoSQL databases, in-memory engines, even custom database engines that you build your self. You can also use Open Sharding compatible database sharding components from any vendor components that supports the [Open Sharding Protocol](https://github.com/AgilData/open-sharding/wiki/Open-Sharding-Protocol).
 
-[RE Library Configuration](https://github.com/AgilData/open-sharding/wiki/Re-Library-Configuration)
-* [Linking using LD LIBRARY PATH](https://github.com/AgilData/open-sharding/wiki/Linking-using-LD-LIBRARY-PATH)
-* [ldconfig](https://github.com/AgilData/open-sharding/wiki/Linking-using-ldconfig)
-* [Build DBT2040 with MYOSP](https://github.com/AgilData/open-sharding/wiki/Build-DBT2040-with-MYOSP)
-* [MyOSP Plan](https://github.com/AgilData/open-sharding/wiki/MyOSP-Plan)
+To learn what Open Sharding is all about, a good place to start is the [Open Sharding Protocol](https://github.com/AgilData/open-sharding/wiki/Open-Sharding-Protocol).
 
-[Open-Sharding-Specifications](https://github.com/AgilData/open-sharding/wiki/Open-Sharding-Specifications)
-* [MySQLBinLogConverter Specification](https://github.com/AgilData/open-sharding/wiki/MySQLBinLogConverter-Specification)
+The key components of the Open Sharding Project are the Open Sharding Protocol and open source Open Sharding Drivers. Open Sharding is designed to allow easy, consistent access to Database Sharding technologies. 
 
-[Build Notes:](https://github.com/AgilData/open-sharding/wiki/Build-Notes:)
-* [Amazon Linux](https://github.com/AgilData/open-sharding/wiki/Amazon-Linux)
-* [Building on FreeBSD](https://github.com/AgilData/open-sharding/wiki/Building-on-FreeBSD)
-* [Debian 5 Lenny](https://github.com/AgilData/open-sharding/wiki/Debian-5-Lenny)
+This project has two public repositories:
+
+    Source/SVN: This repository is used for obtaining binary builds of Open Sharding components.
+    Source/Git: The [Git repository](https://github.com/AgilData/open-sharding/) contains open source Open Sharding source code, allowing developers to build the components themselves, or just browse the source.
+
+The Wiki contains basic documentation for the project. If you do not find the answers you need, you can email: info@open-sharding.org.
