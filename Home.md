@@ -6,3 +6,4 @@
 * [Linking using LD LIBRARY PATH](https://github.com/AgilData/open-sharding/wiki/Linking-using-LD-LIBRARY-PATH)
 * [ldconfig](https://github.com/AgilData/open-sharding/wiki/Linking-using-ldconfig)
 * [Build DBT2040 with MYOSP](https://github.com/AgilData/open-sharding/wiki/Build-DBT2040-with-MYOSP)
+* [MuOSP Plan](https://github.com/AgilData/open-sharding/wiki/MyOSP-Plan)
